@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1129,
+  "structure": "umbrella",
+  "slug": "electricianmorayfield-106",
+  "project": "electrical-services-morayfield-council-and-approvals-8588a40061",
+  "parent_t1_ref": "electricianmorayfield-152",
+  "node_role": "feeder",
+  "money_target": "electricianmorayfield.au",
+  "primary_kw": "electrical services morayfield council and approvals",
+  "intended_url": "https://aumedia.neocities.org/electrical-services-morayfield-council-and-approvals-8588a40061/",
+  "tier": "T2",
+  "writeback_nonce": "08c303c69ab1c699",
+  "links": [
+    {
+      "target_url": "https://sitesau.github.io/electricianmorayfield-152/",
+      "anchor": "a guide to electrical services morayfield before you start",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
